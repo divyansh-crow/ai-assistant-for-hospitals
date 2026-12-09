@@ -1,0 +1,9 @@
+# secrets and local data
+.env
+*.db
+# python
+__pycache__/
+.venv/
+.pytest_cache/
+# node (frontend/dist is kept on purpose, so the app runs without Node)
+node_modules/
